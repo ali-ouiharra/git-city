@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "git-city"
+version = "0.1.0"
+description = "Zero-dependency Python CLI that turns your Git commit history into an ASCII terminal skyline."
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "Apache-2.0"}
+authors = [
+    {name = "ali-ouiharra"}
+]
+keywords = ["git", "cli", "ascii", "visualization", "terminal", "developer-tools"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: Apache Software License",
+    "Operating System :: OS Independent",
+]
+
+[project.scripts]
+git-city = "git_city.cli:main"
+
+[project.urls]
+Homepage = "https://github.com"
+Issues = "https://github.com"
